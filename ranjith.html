@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Analysis Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h2, h3 {
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #000;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .interpretation {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>4.2 DEMOGRAPHIC PROFILE: PERCENTAGE ANALYSIS</h2>
+<p>
+Percentage analysis is used here to create a foundational demographic profile of the respondents. 
+Understanding the age and income distribution is critical for a Telemarketing Executive to tailor 
+their sales pitch effectively and address the specific financial and lifestyle needs of the leads.
+</p>
+
+<h3>Table 4.2.1: Age Distribution of Respondents</h3>
+<table>
+    <tr>
+        <th>Age Group</th>
+        <th>Number of Respondents</th>
+        <th>Percentage (%)</th>
+    </tr>
+    <tr><td>25 - 34 Years</td><td>48</td><td>40.0%</td></tr>
+    <tr><td>35 - 44 Years</td><td>42</td><td>35.0%</td></tr>
+    <tr><td>45 - 54 Years</td><td>20</td><td>16.7%</td></tr>
+    <tr><td>55 Years and Above</td><td>10</td><td>8.3%</td></tr>
+    <tr><th>Total</th><th>120</th><th>100.0%</th></tr>
+</table>
+
+<p class="interpretation">
+<strong>Interpretation:</strong><br>
+The largest segment (40%) falls into the 25–34 age group, followed by 35–44 (35%). This indicates 
+that millennials and early Gen X professionals dominate digital real estate inquiries. Telemarketing 
+strategies should focus on fast, transparent, and tech-driven communication.
+</p>
+
+<h3>Table 4.2.2: Annual Household Income of Respondents</h3>
+<table>
+    <tr>
+        <th>Income Bracket (INR)</th>
+        <th>Number of Respondents</th>
+        <th>Percentage (%)</th>
+    </tr>
+    <tr><td>Below 10 Lakhs</td><td>18</td><td>15.0%</td></tr>
+    <tr><td>10 Lakhs to 20 Lakhs</td><td>46</td><td>38.3%</td></tr>
+    <tr><td>20 Lakhs to 30 Lakhs</td><td>38</td><td>31.7%</td></tr>
+    <tr><td>Above 30 Lakhs</td><td>18</td><td>15.0%</td></tr>
+    <tr><th>Total</th><th>120</th><th>100.0%</th></tr>
+</table>
+
+<p class="interpretation">
+<strong>Interpretation:</strong><br>
+70% of respondents fall within the 10–30 Lakhs range, indicating a strong middle-to-upper-middle 
+class base. Telemarketing should emphasize long-term savings of green housing rather than just premium pricing.
+</p>
+
+<h2>4.3 ANALYSIS OF DIGITAL BEHAVIOR & SUSTAINABLE PREFERENCES</h2>
+
+<h3>Table 4.3.1: Digital Preferences</h3>
+<table>
+    <tr>
+        <th>Digital Preference Metric</th>
+        <th>Agree (%)</th>
+        <th>Neutral (%)</th>
+        <th>Disagree (%)</th>
+    </tr>
+    <tr><td>Prefer Mobile Device</td><td>82.5%</td><td>10.0%</td><td>7.5%</td></tr>
+    <tr><td>3D Virtual Tours Improve Understanding</td><td>78.3%</td><td>15.0%</td><td>6.7%</td></tr>
+    <tr><td>Use e-Brochures</td><td>65.0%</td><td>20.0%</td><td>15.0%</td></tr>
+</table>
+
+<p class="interpretation">
+<strong>Interpretation:</strong><br>
+Mobile-first behavior dominates, with strong reliance on 3D tours. Telemarketing should skip basic 
+descriptions and directly focus on pricing, availability, and site visit conversion.
+</p>
+
+<h2>4.4 HYPOTHESIS TESTING I: CHI-SQUARE ANALYSIS</h2>
+
+<h3>Table 4.4.1: Chi-Square Test</h3>
+<table>
+    <tr>
+        <th>Chi-Square Value</th>
+        <th>df</th>
+        <th>Significance</th>
+        <th>Table Value</th>
+        <th>P-Value</th>
+    </tr>
+    <tr>
+        <td>21.45</td>
+        <td>12</td>
+        <td>0.05</td>
+        <td>21.026</td>
+        <td>0.044</td>
+    </tr>
+</table>
+
+<p class="interpretation">
+<strong>Interpretation:</strong><br>
+Since p &lt; 0.05, the null hypothesis is rejected. Younger buyers are more willing to pay for 
+sustainable features, while older buyers are more price-sensitive.
+</p>
+
+<h2>4.5 HYPOTHESIS TESTING II: CORRELATION ANALYSIS</h2>
+
+<h3>Table 4.5.1: Correlation Results</h3>
+<table>
+    <tr>
+        <th>Variables</th>
+        <th>Correlation (r)</th>
+        <th>P-Value</th>
+        <th>N</th>
+    </tr>
+    <tr>
+        <td>Digital Trust vs Site Visit</td>
+        <td>0.784</td>
+        <td>0.000</td>
+        <td>120</td>
+    </tr>
+</table>
+
+<p class="interpretation">
+<strong>Interpretation:</strong><br>
+A strong positive correlation exists. Higher digital trust significantly increases the likelihood 
+of site visit conversion, highlighting the importance of online reputation and transparency.
+</p>
+
+<h2>4.6 HYPOTHESIS TESTING III: ONE-WAY ANOVA</h2>
+
+<h3>Table 4.6.1: ANOVA Results</h3>
+<table>
+    <tr>
+        <th>Source</th>
+        <th>Sum of Squares</th>
+        <th>df</th>
+        <th>Mean Square</th>
+        <th>F-Value</th>
+        <th>P-Value</th>
+    </tr>
+    <tr>
+        <td>Between Groups</td>
+        <td>45.62</td>
+        <td>3</td>
+        <td>15.20</td>
+        <td>6.84</td>
+        <td>0.002</td>
+    </tr>
+    <tr>
+        <td>Within Groups</td>
+        <td>257.81</td>
+        <td>116</td>
+        <td>2.22</td>
+        <td>-</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>Total</td>
+        <td>303.43</td>
+        <td>119</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+    </tr>
+</table>
+
+<p class="interpretation">
+<strong>Interpretation:</strong><br>
+Significant differences exist across income groups. High-income buyers value sustainability as 
+prestige, while middle-income buyers focus on cost savings and ROI.
+</p>
+
+</body>
+</html>
